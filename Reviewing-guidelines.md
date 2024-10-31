@@ -17,7 +17,7 @@ This page contains some guidelines for potential reviewers of new and updated sp
 
 # General guidelines
 - Feel free to be nitpicky / tend toward more questions on PRs! Specs need to be correct to be useful, so tiny-detail questions are worth asking, even if they don't seem important.
-- Try loading each (concrete, non-parameterized) module and running `:check-docstrings` to make sure the tests will work. Eventually this will be part of CI.
+- Try loading each (concrete, non-parameterized) module and running `:check-docstrings` with SMT solver delivered in (what4-solvers)[https://github.com/GaloisInc/what4-solvers/releases/tag/snapshot-20240212] to make sure the tests will work. Eventually this will be part of CI.
 
 # Gold standard criteria
 A _gold standard_ specification has the following requirements:
